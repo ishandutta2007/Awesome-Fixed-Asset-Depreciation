@@ -43,65 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Fixed Asset Depreciation](https://www.xero.com/accounting-software/manage-fixed-assets/)**  
-
-  Cloud accounting fixed asset register supporting straight-line, declining balance, and full write-off methods with automated journal entries and disposal tracking.
-
-
-
-- **[Sage Fixed Assets](https://sage.com)**  
-
-  Enterprise-grade depreciation and asset lifecycle solution supporting over 50 depreciation methods, complex US/global tax rules, and ERP integrations.
-
-
-
-- **[Asset Panda](https://www.assetpanda.com/)**  
-
-  Cloud-native asset tracking platform with custom depreciation templates, mobile barcode/RFID auditing, and direct journal syncs to ERPs like Xero and NetSuite.
-
-
-
-- **[Bloomberg Fixed Assets](https://bloombergtax.com)**  
-
-  Tax-focused fixed asset software designed for complex federal, state, and international depreciation compliance, bonus depreciation, and multi-book calculations.
-
-
-
-- **[BNA Fixed Assets](https://bloombergtax.com)**  
-
-  Legacy enterprise tax and GAAP depreciation engine (now part of Bloomberg Tax) built for high-volume corporate asset registers and regulatory tax audits.
-
-
-
-- **[NetSuite Fixed Assets Management](https://netsuite.com)**  
-
-  Native ERP module automating multi-book depreciation schedules, lease accounting, asset splits/transfers, and general ledger postings.
-
-
-
-- **[EZOfficeInventory (EZO EAM)](https://ezo.io)**  
-
-  Equipment and asset management platform linking physical barcode/RFID verification and maintenance history with straight-line and declining-balance depreciation schedules.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Financial close automation platform that reconciles fixed asset subledgers against general ledger accounts and automates month-end depreciation journal substantiation.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accounting workflow and close management software featuring automated fixed asset roll-forward reconciliations and tie-outs between depreciation schedules and the GL.
-
-
-
-- **[Numeric](https://www.numeric.io/)**  
-
-  AI-powered month-end close and reconciliation platform that monitors fixed asset subledger variances, flags anomalies, and streamlines depreciation close checklists.
+| Tool | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Bloomberg Fixed Assets](https://bloombergtax.com)** | Tax-focused fixed asset software designed for complex federal, state, and international depreciation compliance, bonus depreciation, and multi-book calculations. | Quote-based enterprise pricing (varies by user count & asset volume; no public flat rate) | No free tier or free trial; scheduled sales demo only | ~$12B+ parent revenue (Bloomberg L.P.) |
+| **[BNA Fixed Assets](https://bloombergtax.com)** | Legacy enterprise tax and GAAP depreciation engine (now part of Bloomberg Tax) built for high-volume corporate asset registers and regulatory tax audits. | Quote-based enterprise pricing (varies by user count & asset volume; no public flat rate) | No free tier or free trial; scheduled sales demo only | ~$12B+ parent revenue (Bloomberg L.P.) |
+| **[NetSuite Fixed Assets Management](https://netsuite.com)** | Native ERP module automating multi-book depreciation schedules, lease accounting, asset splits/transfers, and general ledger postings. | ~$300–$600/month add-on (requires base NetSuite ERP ~$25,000–$35,000+/year) | No free tier or self-serve trial; guided sales demo / test drive only | ~$4.4B+ annualized revenue (Oracle NetSuite division) |
+| **[Sage Fixed Assets](https://sage.com)** | Enterprise-grade depreciation and asset lifecycle solution supporting over 50 depreciation methods, complex US/global tax rules, and ERP integrations. | ~$300/month subscription (or ~$5,500 upfront perpetual license + ~$1,600/year maintenance) | No free tier or self-serve trial; live sales demo / VAR walkthrough only | ~$3B+ annual revenue (The Sage Group plc, LSE: SGE) |
+| **[Xero Fixed Asset Depreciation](https://www.xero.com/accounting-software/manage-fixed-assets/)** | Cloud accounting fixed asset register supporting straight-line, declining balance, and full write-off methods with automated journal entries and disposal tracking. | ~$25–$32/month (Starter / Early plan; unlimited users, capped invoices/bills) | 30-day free trial (full core access, no credit card required; no permanent free tier) | ~$1.3B+ USD annual revenue (~$9B–$14B+ market cap, ASX: XRO) |
+| **[BlackLine](https://blackline.com)** | Financial close automation platform that reconciles fixed asset subledgers against general ledger accounts and automates month-end depreciation journal substantiation. | ~$12,800–$17,500/year (entry-level annual subscription) | No free tier or self-serve trial; scheduled corporate demo & scoping call only | ~$750M–$760M TTM revenue (~$1.4B–$1.5B market cap) |
+| **[FloQast](https://floqast.com)** | Accounting workflow and close management software featuring automated fixed asset roll-forward reconciliations and tie-outs between depreciation schedules and the GL. | ~$999/month (~$12,000–$15,000+/year entry-level) | No free tier or self-serve trial; sales-led demo only | $200M+ ARR ($1.6B valuation) |
+| **[Numeric](https://www.numeric.io/)** | AI-powered month-end close and reconciliation platform that monitors fixed asset subledger variances, flags anomalies, and streamlines depreciation close checklists. | ~$2,000–$12,000+/month (estimated mid-market deployment) | No free tier or self-serve trial; sales-led demo & proof-of-concept only | ~$89M total funding ($51M Series B, private ARR) |
+| **[EZOfficeInventory (EZO EAM)](https://ezo.io)** | Equipment and asset management platform linking physical barcode/RFID verification and maintenance history with straight-line and declining-balance depreciation schedules. | ~$44.75–$63.55/month (Essential plan, billed annually for 100–300 items) | 14–15 day free trial (no credit card required; limited by item count; no permanent free tier) | ~$20M–$50M estimated annual revenue (private) |
+| **[Asset Panda](https://www.assetpanda.com/)** | Cloud-native asset tracking platform with custom depreciation templates, mobile barcode/RFID auditing, and direct journal syncs to ERPs like Xero and NetSuite. | ~$3,000–$4,200/year (Starter / Pro for 5 full users & ~1,000+ assets) | 7-day free trial (full-featured account, no credit card required; no permanent free tier) | ~$11M–$14M estimated ARR (bootstrapped/private) |
 
 
 
