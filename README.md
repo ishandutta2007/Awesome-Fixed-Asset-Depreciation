@@ -1,47 +1,45 @@
-# Awesome-Fixed-Asset-Depreciation
-# Awesome-Fixed-Asset-Depreciation
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Fixed Asset Depreciation — Automated Depreciation Schedules, GAAP/IFRS/Tax Compliance & GL Reconciliation" width="100%" />
+</p>
 
-## Top Fixed Asset Depreciation Tools Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Depreciation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fixed-Asset-Depreciation?style=flat-square&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Depreciation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Fixed-Asset-Depreciation?style=flat-square&color=blue" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Fixed Asset Depreciation
 
+## 🏛️ Top Fixed Asset Depreciation Tools Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Automated Depreciation Schedules, GAAP/IFRS/Tax Compliance & General Ledger Reconciliation*  
-
+**Curated List of Fixed Asset Depreciation Software, SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Automated Depreciation Schedules, GAAP/IFRS/MACRS Tax Compliance, Asset Lifecycle Tracking & General Ledger Reconciliation*  
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Fixed Asset Depreciation**. These tools automate depreciation schedules (Straight-Line, Declining Balance, MACRS, Sum-of-the-Years'-Digits, Units of Production), manage multi-book tax and GAAP/IFRS reporting, handle asset disposals/impairments, and post recurring journal entries directly to the general ledger.
 
+**Examples** include Xero Fixed Asset Depreciation, Sage Fixed Assets, Asset Panda, Bloomberg Fixed Assets, BNA Fixed Assets, NetSuite Fixed Assets, EZOfficeInventory, BlackLine, FloQast, and Numeric.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Fixed Asset Depreciation**. These tools automate depreciation schedules (Straight-Line, Declining Balance, MACRS, Sum-of-the-Years'-Digits, Units of Production), manage multi-book tax and GAAP reporting, handle asset disposals/impairments, and post recurring journal entries directly to the general ledger.
-
-
-
-**Examples** include Xero Fixed Asset Depreciation, Sage Fixed Assets, Asset Panda, Bloomberg Fixed Assets, BNA Fixed Assets, NetSuite Fixed Assets, EZOfficeInventory, BlackLine, FloQast, and Numeric (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted fixed asset accounting, automated depreciation engines, and plaintext/developer-friendly financial ledgers — ideal for finance teams, accountants, startups, and developers building auditable, vendor-lock-in-free accounting systems.
-
-
+**Open-source emphasis**: This section is expanded with major active projects for self-hosted fixed asset accounting, automated depreciation engines, and plain-text/developer-friendly financial ledgers — ideal for finance teams, accountants, startups, and developers building auditable, vendor-lock-in-free accounting systems.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+## 📊 Sector Overview & Market Dynamics
 
-## Table of Contents
+The global **Fixed Asset Management & Depreciation Software** market is valued at approximately **$4.8 billion to $5.8 billion** (projected to reach **$9B–$15B+** over the next decade at a **~10.5%–11.6% CAGR**), driven by strict accounting regulations (GAAP, IFRS 16, ASC 842, IRS MACRS) and cloud ERP automation. The sector is **fragmented to moderately concentrated**: while enterprise giants (Oracle NetSuite, Sage, Bloomberg, SAP) hold significant share among large corporations, a wide ecosystem of specialized mid-market and cloud-native point solutions (BlackLine, FloQast, Asset Panda, EZO, Numeric) competes actively without a single winner-take-all monopoly.
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Tool | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -56,158 +54,86 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[EZOfficeInventory (EZO EAM)](https://ezo.io)** | Equipment and asset management platform linking physical barcode/RFID verification and maintenance history with straight-line and declining-balance depreciation schedules. | ~$44.75–$63.55/month (Essential plan, billed annually for 100–300 items) | 14–15 day free trial (no credit card required; limited by item count; no permanent free tier) | ~$20M–$50M estimated annual revenue (private) |
 | **[Asset Panda](https://www.assetpanda.com/)** | Cloud-native asset tracking platform with custom depreciation templates, mobile barcode/RFID auditing, and direct journal syncs to ERPs like Xero and NetSuite. | ~$3,000–$4,200/year (Starter / Pro for 5 full users & ~1,000+ assets) | 7-day free trial (full-featured account, no credit card required; no permanent free tier) | ~$11M–$14M estimated ARR (bootstrapped/private) |
 
+## 🔓 Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending).
 
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)**  
-
-  Full-featured open-source ERP with an enterprise fixed asset module supporting multiple finance books, automated depreciation schedules, CWIP accounting, and asset value adjustments.
-
-
-
-- **[Odoo Community Edition](https://github.com)**  
-
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Open-source business suite offering modular asset registers, automated straight-line/degressive depreciation boards, and direct general ledger journal integration.
 
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP with an enterprise fixed asset module supporting multiple finance books, automated depreciation schedules, CWIP accounting, and asset value adjustments.
 
-
-- **[Snipe-IT](https://github.com)**  
-
+- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Popular open-source IT asset management system featuring built-in asset depreciation schedules, custom category rates, and book value tracking.
 
-
-
-- **[Akaunting](https://github.com)**  
-
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, self-hosted online accounting software with fixed asset tracking extensions for calculating periodic depreciation and posting expense entries.
 
-
-
-- **[FrontAccounting](https://github.com/FrontAccountingERP/FA)**  
-
-  Open-source web-based ERP and double-entry accounting system with native fixed asset classes, valuation, and automated period depreciation processing.
-
-
-
-- **[Moqui Framework / MR-Boss](https://github.com/moqui/mr-boss)**  
-
-  Open-source enterprise automation framework featuring fiscal-month depreciation runs, net book value tracking, asset capitalization, and GL postings.
-
-
-
-- **[LedgerSMB](https://github.com)**  
-
-  Open-source double-entry accounting and ERP system supporting fixed asset registers, straight-line depreciation calculations, and audit-ready financial statements.
-
-
-
-- **[iDempiere](https://github.com)**  
-
-  Enterprise-grade open-source ERP/CRM with comprehensive fixed asset accounting, multi-book depreciation methods, revaluation, and disposal workflows.
-
-
-
-- **[Dolibarr ERP & CRM](https://github.com)**  
-
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Modular open-source ERP suite offering community accounting and fixed asset modules for tracking capital expenditures and yearly depreciation.
 
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Double-entry plain-text accounting system widely used with depreciation plugins for auditable, version-controlled fixed asset schedules.
 
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Robust, cross-platform plain-text accounting tool supporting automated periodic depreciation entries and multi-period balance sheet reporting.
 
-- **[Beancount Auto-Depreciation](https://github.com/hktkzyx/auto-depreciation)**  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+  Open-source personal and small-business double-entry accounting software with scheduled transactions for recurring fixed asset depreciation.
 
+- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+  Enterprise-grade open-source ERP/CRM with comprehensive fixed asset accounting, multi-book depreciation methods, revaluation, and disposal workflows.
+
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+  Open-source double-entry accounting and ERP system supporting fixed asset registers, straight-line depreciation calculations, and audit-ready financial statements.
+
+- **[FrontAccounting](https://github.com/FrontAccountingERP/FA)** [![GitHub stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
+  Open-source web-based ERP and double-entry accounting system with native fixed asset classes, valuation, and automated period depreciation processing.
+
+- **[Beancount Auto-Depreciation](https://github.com/hktkzyx/auto-depreciation)** [![GitHub stars](https://img.shields.io/github/stars/hktkzyx/auto-depreciation?style=social&color=white)](https://github.com/hktkzyx/auto-depreciation/stargazers)  
   Open-source Python plugin for Beancount plain-text accounting that automatically generates periodic depreciation postings from asset useful life and residual value metadata.
 
+- **[Moqui Framework / MR-Boss](https://github.com/moqui/mr-boss)** [![GitHub stars](https://img.shields.io/github/stars/moqui/mr-boss?style=social&color=white)](https://github.com/moqui/mr-boss/stargazers)  
+  Open-source enterprise automation framework featuring fiscal-month depreciation runs, net book value tracking, asset capitalization, and GL postings.
 
-
-- **[Liberu Accounting Depreciation Module](https://github.com/liberusoftware/module-accounting-depreciation)**  
-
-  Provider-neutral PHP/Laravel package owning depreciation methods, conventions, useful life, residual values, tax books, and forecast read models.
-
-
-
-- **[QuickSheet Depreciation Extension](https://github.com)**  
-
-  Open-source .NET extension for generating straight-line and MACRS tax depreciation schedules directly inside spreadsheet workflows.
-
-
-
-- **[MCP Asset Register](https://github.com)**  
-
-  TypeScript Model Context Protocol (MCP) server managing a fixed asset register with tax-authority depreciation schedules, journal entries, and gain-on-sale calculations.
-
-
-
-- **[TPT Free ERP](https://github.com/tpt-solutions/tpt-free-erp)**  
-
+- **[TPT Free ERP](https://github.com/tpt-solutions/tpt-free-erp)** [![GitHub stars](https://img.shields.io/github/stars/tpt-solutions/tpt-free-erp?style=social&color=white)](https://github.com/tpt-solutions/tpt-free-erp/stargazers)  
   MIT-licensed Laravel and PostgreSQL ERP featuring a dedicated REST API module for asset lifecycle management and straight-line depreciation.
 
+- **[Liberu Accounting Depreciation Module](https://github.com/liberusoftware/module-accounting-depreciation)** [![GitHub stars](https://img.shields.io/github/stars/liberusoftware/module-accounting-depreciation?style=social&color=white)](https://github.com/liberusoftware/module-accounting-depreciation/stargazers)  
+  Provider-neutral PHP/Laravel package owning depreciation methods, conventions, useful life, residual values, tax books, and forecast read models.
 
+**Frameworks for building custom systems**: Combine **ERPNext** or **Odoo** (core ledger & asset register) with **PostgreSQL**, **Python (Pandas)**, and **Metabase** or **Apache Superset** for real-time depreciation forecasting and audit reporting.
 
-- **[My Depreciation Calculator](https://github.com)**  
-
-  Open-source Next.js and TypeScript web calculator for quickly modeling MACRS and Straight-Line depreciation schedules.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[ZeraBooks Month-End Adjusting Entries](https://github.com)** for generating depreciation journal entries directly from CSV schedules.
-
-- **[Cashflows Python Library](https://github.com)** for programmatic straight-line, declining-balance, and sum-of-the-years'-digits modeling.
-
-- **[FinTessera Fixed Assets](https://github.com/saifmodan2006/FinTessera)** for approval-controlled fixed asset accounting and reconciliation workflows.
-
-- **[APPNEURAL Asset Tracking ERP](https://github.com)** for IT equipment assignment, lifecycle tracking, and depreciation.
-
-- Many community **Plain-Text Accounting (hledger / Beancount)** scripts and **Python/R financial modeling** libraries for custom tax-book schedules.
-
-
-
-**Frameworks for building custom systems**: Combine **ERPNext** or **Odoo** (core ledger & asset register) with **PostgreSQL**, **Python (Pandas/Cashflows)**, and **Metabase** or **Apache Superset** for real-time depreciation forecasting and audit reporting.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
 4. Submit PR with a short explanation.
-
-
 
 Star the repo if you find it useful!
 
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Fixed-Asset-Depreciation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Fixed-Asset-Depreciation&type=date&legend=top-left)
 
+## 💖 Support
 
-## Disclaimer
+Thank you for exploring **Awesome Fixed Asset Depreciation**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to customize or contribute
+- 📢 **Sharing** it with your finance, accounting, or engineering team
 
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and curation!
 
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Fixed asset depreciation schedules must comply with applicable accounting standards and tax laws (GAAP, IFRS, IRS MACRS, local statutory rates).
-
 - Self-hosted open-source accounting solutions require proper access controls, audit trails, and backup procedures.
-
-
 
 ---
 
-
-
 **Made for accountants, controllers, finance teams, and open-source developers.**  
-
 Let's make fixed asset depreciation more transparent, automated, and auditable.
