@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Depreciation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fixed-Asset-Depreciation?style=flat-square&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Depreciation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fixed-Asset-Depreciation?style=flat-square&color=yellow" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Depreciation/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Fixed-Asset-Depreciation?style=flat-square&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -56,51 +56,51 @@ The global **Fixed Asset Management & Depreciation Software** market is valued a
 
 ## 🔓 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending).
+Sorted by GitHub Stars_Count (descending).
 
-- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Open-source business suite offering modular asset registers, automated straight-line/degressive depreciation boards, and direct general ledger journal integration.
 
-- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP with an enterprise fixed asset module supporting multiple finance books, automated depreciation schedules, CWIP accounting, and asset value adjustments.
 
-- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Popular open-source IT asset management system featuring built-in asset depreciation schedules, custom category rates, and book value tracking.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, self-hosted online accounting software with fixed asset tracking extensions for calculating periodic depreciation and posting expense entries.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Modular open-source ERP suite offering community accounting and fixed asset modules for tracking capital expenditures and yearly depreciation.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Double-entry plain-text accounting system widely used with depreciation plugins for auditable, version-controlled fixed asset schedules.
 
-- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Robust, cross-platform plain-text accounting tool supporting automated periodic depreciation entries and multi-period balance sheet reporting.
 
-- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
+- **[GnuCash](https://github.com/Gnucash/gnucash)** [![GitHub_Stars](https://img.shields.io/github/stars/Gnucash/gnucash?style=social&color=white)](https://github.com/Gnucash/gnucash/stargazers)  
   Open-source personal and small-business double-entry accounting software with scheduled transactions for recurring fixed asset depreciation.
 
-- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Enterprise-grade open-source ERP/CRM with comprehensive fixed asset accounting, multi-book depreciation methods, revaluation, and disposal workflows.
 
-- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
+- **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers)  
   Open-source double-entry accounting and ERP system supporting fixed asset registers, straight-line depreciation calculations, and audit-ready financial statements.
 
-- **[FrontAccounting](https://github.com/FrontAccountingERP/FA)** [![GitHub stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
+- **[FrontAccounting](https://github.com/FrontAccountingERP/FA)** [![GitHub_Stars](https://img.shields.io/github/stars/FrontAccountingERP/FA?style=social&color=white)](https://github.com/FrontAccountingERP/FA/stargazers)  
   Open-source web-based ERP and double-entry accounting system with native fixed asset classes, valuation, and automated period depreciation processing.
 
-- **[Beancount Auto-Depreciation](https://github.com/hktkzyx/auto-depreciation)** [![GitHub stars](https://img.shields.io/github/stars/hktkzyx/auto-depreciation?style=social&color=white)](https://github.com/hktkzyx/auto-depreciation/stargazers)  
+- **[Beancount Auto-Depreciation](https://github.com/hktkzyx/auto-depreciation)** [![GitHub_Stars](https://img.shields.io/github/stars/hktkzyx/auto-depreciation?style=social&color=white)](https://github.com/hktkzyx/auto-depreciation/stargazers)  
   Open-source Python plugin for Beancount plain-text accounting that automatically generates periodic depreciation postings from asset useful life and residual value metadata.
 
-- **[Moqui Framework / MR-Boss](https://github.com/moqui/mr-boss)** [![GitHub stars](https://img.shields.io/github/stars/moqui/mr-boss?style=social&color=white)](https://github.com/moqui/mr-boss/stargazers)  
+- **[Moqui Framework / MR-Boss](https://github.com/moqui/mr-boss)** [![GitHub_Stars](https://img.shields.io/github/stars/moqui/mr-boss?style=social&color=white)](https://github.com/moqui/mr-boss/stargazers)  
   Open-source enterprise automation framework featuring fiscal-month depreciation runs, net book value tracking, asset capitalization, and GL postings.
 
-- **[TPT Free ERP](https://github.com/tpt-solutions/tpt-free-erp)** [![GitHub stars](https://img.shields.io/github/stars/tpt-solutions/tpt-free-erp?style=social&color=white)](https://github.com/tpt-solutions/tpt-free-erp/stargazers)  
+- **[TPT Free ERP](https://github.com/tpt-solutions/tpt-free-erp)** [![GitHub_Stars](https://img.shields.io/github/stars/tpt-solutions/tpt-free-erp?style=social&color=white)](https://github.com/tpt-solutions/tpt-free-erp/stargazers)  
   MIT-licensed Laravel and PostgreSQL ERP featuring a dedicated REST API module for asset lifecycle management and straight-line depreciation.
 
-- **[Liberu Accounting Depreciation Module](https://github.com/liberusoftware/module-accounting-depreciation)** [![GitHub stars](https://img.shields.io/github/stars/liberusoftware/module-accounting-depreciation?style=social&color=white)](https://github.com/liberusoftware/module-accounting-depreciation/stargazers)  
+- **[Liberu Accounting Depreciation Module](https://github.com/liberusoftware/module-accounting-depreciation)** [![GitHub_Stars](https://img.shields.io/github/stars/liberusoftware/module-accounting-depreciation?style=social&color=white)](https://github.com/liberusoftware/module-accounting-depreciation/stargazers)  
   Provider-neutral PHP/Laravel package owning depreciation methods, conventions, useful life, residual values, tax books, and forecast read models.
 
 **Frameworks for building custom systems**: Combine **ERPNext** or **Odoo** (core ledger & asset register) with **PostgreSQL**, **Python (Pandas)**, and **Metabase** or **Apache Superset** for real-time depreciation forecasting and audit reporting.
